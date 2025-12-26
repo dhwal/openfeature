@@ -22,7 +22,7 @@ public class EmployeeController {
     public ResponseEntity<String> getEmployeeName() {
         final Client openFeatureClient = openFeatureAPI.getClient();
         log.info("Getting employee name");
-        if(openFeatureClient.getBooleanValue("is-onboarding", false)) {
+        if(openFeatureClient.getBooleanValue("is-welcome", false)) {
             return ResponseEntity.ok("Hello Employee");
         } else {
             return ResponseEntity.ok("Bye Employee");

@@ -1,3 +1,5 @@
 spring:
   application:
     name: openfeature
+server:
+  port: 8082
